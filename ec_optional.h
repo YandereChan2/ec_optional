@@ -20,6 +20,8 @@ namespace Yc
             union U
             {
                 T t;
+                constexpr U() noexcept {}
+                ~U() = default;
             }u;
             constexpr ec_optional_trivially_copyable(ErrorCode ec)noexcept : ec{ec}
             { }
@@ -34,6 +36,7 @@ namespace Yc
             union U
             {
                 T t;
+                constexpr U() noexcept {}
                 ~U() = default;
             }u;
             constexpr ec_optional_trivially_destructable(ErrorCode ec)noexcept : ec{ec}
@@ -129,6 +132,7 @@ namespace Yc
             union U
             {
                 T t;
+                constexpr U() noexcept {}
                 ~U()
                 { }
             }u;
