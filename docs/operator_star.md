@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::operator->`,`Yc::ec_optional<T,ErrorCode,no_error>::operator*`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::operator->`,`Yc::ec_optional<T,ErrorCode,no_error_value>::operator*`
 
 ```C++
 constexpr T* operator->()noexcept; //(1)

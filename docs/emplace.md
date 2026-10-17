@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::emplace`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::emplace`
 
 ```C++
 template<class... Args>

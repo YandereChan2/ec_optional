@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::legacy_function_invoke`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::legacy_function_invoke`
 
 ```C++
 template<class Func>

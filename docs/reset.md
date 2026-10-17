@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::reset`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::reset`
 
 ```C++
 constexpr void reset(ErrorCode ec)noexcept;

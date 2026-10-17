@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::swap`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::swap`
 
 ```C++
 constexpr void swap(ec_optional& other)noexcept(std::is_nothrow_move_constructible_v<T>&&std::is_nothrow_swappable_v<T>);

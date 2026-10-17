@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::value`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::value`
 
 ```C++
 constexpr T& value()&; //(1)

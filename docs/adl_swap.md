@@ -1,8 +1,8 @@
 # `Yc::swap(Yc::ec_optional)`
 
 ```C++
-template<class T, class ErrorCode, ErrorCode no_err>
-constexpr void swap(ec_optional<T, ErrorCode, no_err>& l, ec_optional<T, ErrorCode, no_err>&r)
+template<class T, class ErrorCode, ErrorCode no_error_value>
+constexpr void swap(ec_optional<T, ErrorCode, no_error_value>& l, ec_optional<T, ErrorCode, no_error_value>& r)
     noexcept(std::is_nothrow_move_constructible_v<T>&&std::is_nothrow_swappable_v<T>);
 ```
 

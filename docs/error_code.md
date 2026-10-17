@@ -1,4 +1,4 @@
-# `Yc::ec_optional<T,ErrorCode,no_error>::error_code`
+# `Yc::ec_optional<T,ErrorCode,no_error_value>::error_code`
 
 ```C++
 constexpr ErrorCode error_code()const noexcept;
